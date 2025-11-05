@@ -1,0 +1,13 @@
+*.class
+*.jar
+out/
+bin/
+.vscode/
+.idea/
+*.iml
+*.log
+*.tmp
+animals.txt
+zookeepers.txt
+visitors.txt
+temp*.txt
